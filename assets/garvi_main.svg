@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns:xodm="http://www.corel.com/coreldraw/odm/2003"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 72.7 72.7"
+	 style="enable-background:new 0 0 72.7 72.7;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_1_);}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#FEFEFE;}
+</style>
+<g id="Layer_x0020_1">
+	<g id="_2391152668816">
+		
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="2240.5144" y1="-2168.9385" x2="2359.2046" y2="-2282.6985" gradientTransform="matrix(0.4172 0 0 -0.4172 -922.6432 -891.7737)">
+			<stop  offset="0" style="stop-color:#658B48"/>
+			<stop  offset="0.4902" style="stop-color:#77A5BC"/>
+			<stop  offset="1" style="stop-color:#162F49"/>
+		</linearGradient>
+		<path class="st0" d="M10.1,0h52.4c5.6,0,10.1,4.5,10.1,10.1v52.4c0,5.6-4.5,10.1-10.1,10.1H10.1C4.5,72.7,0,68.1,0,62.5V10.1
+			C0,4.5,4.5,0,10.1,0z"/>
+		<path class="st1" d="M35.6,60.9c-13.9-0.1-25.2-11.4-25.2-25.4c0-14,11.3-25.3,25.2-25.4V60.9L35.6,60.9z"/>
+		<path class="st1" d="M51.3,10.3c5.2,0,9.5,4.2,9.5,9.5s-4.2,9.5-9.5,9.5s-9.5-4.2-9.5-9.5S46.1,10.3,51.3,10.3z"/>
+		<polygon class="st1" points="41.7,42.1 60.9,42.1 60.9,61.1 41.7,61.1 		"/>
+	</g>
+</g>
+</svg>

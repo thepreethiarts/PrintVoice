@@ -1,0 +1,26 @@
+[package]
+name = "printflow_erp"
+version = "1.0.0"
+description = "PrintFlow ERP - Garvi Screen Printing Desktop Application"
+authors = ["Garvi Screen Printing"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.33", features = ["bundled", "backup"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+opt-level = 3
+lto = false
+codegen-units = 1
+panic = "unwind"
+strip = false

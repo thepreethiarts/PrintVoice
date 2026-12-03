@@ -1,0 +1,33 @@
+# Rust / Cargo build outputs
+target/
+src-tauri/target/
+**/*.rs.bk
+Cargo.lock
+
+# Binaries and executables
+*.exe
+*.dll
+*.pdb
+*.log
+stderr.txt
+stdout.txt
+panic.log
+
+# Visual Studio & IDE files
+.vs/
+.vscode/
+
+# SQLite databases and temp files
+*.db
+*.db-shm
+*.db-wal
+
+# Python & PyInstaller build artifacts
+**/__pycache__/
+*.pyc
+installer/build/
+installer/dist/
+
+# Runtime preview & PDF caches
+cache/
+pdf/
